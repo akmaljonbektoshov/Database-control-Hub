@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: DB control hub
+
+  datasource:
+    username: postgres
+    password: root123
+    url: jdbc:postgresql://localhost:5432/postgres
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: none
+    show-sql: true
+  jackson:
+    time-zone: Asia/Tashkent
